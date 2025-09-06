@@ -5,3 +5,17 @@ airflow.db
 data/
 simple_auth_manager_passwords.json.generated
 logs/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+
+# Credentials / Sensitive files
+*.json
+
+# Data
+data/
+*.db
